@@ -1,0 +1,43 @@
+/* ===== General ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Helvetica Neue', Arial, sans-serif; background-color: #fafafa; color: #222; }
+
+/* ===== Navbar ===== */
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 15px 30px; background-color: #111; }
+.logo { color: #fff; font-size: 26px; font-weight: 600; }
+.navbar ul { list-style: none; display: flex; }
+.navbar ul li { margin-left: 20px; }
+.navbar ul li a { color: #fff; text-decoration: none; padding: 8px 16px; border-radius: 5px; transition: 0.3s; }
+.navbar ul li a:hover, .navbar ul li a.active { background-color: #c49b63; }
+
+/* ===== Hero Section ===== */
+.hero { background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1615219796297-3200b5aa34d3') center/cover no-repeat; color: #fff; text-align: center; padding: 80px 20px; }
+.hero h2 { font-size: 48px; margin-bottom: 15px; }
+.hero p { font-size: 20px; }
+
+/* ===== Sections ===== */
+.section { text-align: center; padding: 50px 20px; }
+.section img { width: 60%; max-width: 600px; border-radius: 10px; margin-bottom: 20px; }
+.section iframe { width: 70%; height: 300px; border-radius: 10px; margin-bottom: 20px; }
+
+/* ===== Table ===== */
+table { width: 70%; margin: auto; border-collapse: collapse; }
+th, td { padding: 12px; border: 1px solid #ccc; }
+th { background-color: #111; color: white; }
+tr:nth-child(even) { background-color: #f2f2f2; }
+
+/* ===== Contact Form ===== */
+.contact-section { text-align: center; padding: 60px 20px; }
+form { max-width: 400px; margin: auto; background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+form label { display: block; text-align: left; margin-top: 15px; font-weight: bold; }
+form input { width: 100%; padding: 12px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px; }
+form button { margin-top: 20px; width: 100%; padding: 12px; background-color: #c49b63; color: #fff; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; }
+form button:hover { background-color: #a47c4c; }
+
+/* ===== Map ===== */
+.map-section { text-align: center; padding: 60px 20px; }
+.map-section iframe { width: 85%; height: 300px; border-radius: 10px; border: none; }
+
+/* ===== Footer ===== */
+footer { background-color: #111; color: white; text-align: center; padding: 20px; }
+footer a { color: #c49b63; text-decoration: none; margin: 0 8px; }
